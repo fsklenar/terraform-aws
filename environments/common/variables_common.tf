@@ -39,7 +39,7 @@ variable "cidr_mask" {
 # Allowed IP for SSH access
 variable "whitelist-ssh-ip" {
   description = "Allowed IP for SSH access"
-  default = "37.139.8.159/32"
+  default = "2.28.232.185/32"
 }
 
 
